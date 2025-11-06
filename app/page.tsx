@@ -485,7 +485,7 @@ const activeIndex = (() => {
       <section id="contact" className="bg-gradient-to-r from-indigo-600 to-cyan-500 text-white py-16">
         <div className="max-w-6xl mx-auto px-6 text-center">
           <h2 className="text-3xl font-bold">Contact & Support</h2>
-          <p className="mt-2">Questions? Write to us at <a href="mailto:hackathon@cordito.com" className="underline font-semibold">hackathon@cordito.com</a></p>
+          <p className="mt-2">Questions? Write to us at <a href="mailto:iconnect@cordito.com" className="underline font-semibold">hackathon@cordito.com</a></p>
           <form onSubmit={(e) => e.preventDefault()} className="mt-6 grid gap-3 max-w-xl mx-auto">
             <input className="p-3 rounded text-gray-900" placeholder="Your name" />
             <input className="p-3 rounded text-gray-900" type="email" placeholder="Email" />
