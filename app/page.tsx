@@ -259,6 +259,66 @@ const activeIndex = (() => {
         </div>
       </section>
 
+      {/* ================= HOW IT WORKS ================= */}
+<section id="how-it-works" className="max-w-6xl mx-auto px-6 py-16">
+  <h2 className="text-3xl font-bold text-center text-indigo-700 mb-4">
+    Participating for the First Time? Don’t Worry, We Got You Covered!
+  </h2>
+  <p className="text-center text-gray-700 mb-10 max-w-3xl mx-auto">
+    Whether you’re new to hackathons or building for the first time, this
+    step-by-step journey will help you understand exactly how Cordito
+    Hackathon 2025 works.
+  </p>
+
+  <div className="grid md:grid-cols-5 gap-6">
+    {[
+      {
+        icon: "🧑‍💻",
+        title: "Register & Choose a Track",
+        desc: "Team Innovators signs up and picks a challenge that excites them.",
+      },
+      {
+        icon: "🧠",
+        title: "Ideate & Plan",
+        desc: "They brainstorm ideas, assign roles, and design their prototype using available resources.",
+      },
+      {
+        icon: "⚙️",
+        title: "Build with Mentorship",
+        desc: "They code their project while attending Cordito’s technical and mentorship sessions.",
+      },
+      {
+        icon: "🧾",
+        title: "Submit & Refine",
+        desc: "They submit their GitHub repo and a short demo video before the deadline.",
+      },
+      {
+        icon: "🏁",
+        title: "Showcase at the Finale",
+        desc: "Top teams are invited to Bengaluru for the grand finale and recognition!",
+      },
+    ].map((step, i) => (
+      <motion.div
+        key={i}
+        className="bg-white rounded-2xl shadow p-6 text-center hover:shadow-lg transition"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, delay: i * 0.1 }}
+        viewport={{ once: true }}
+      >
+        <div className="text-4xl mb-3">{step.icon}</div>
+        <h3 className="font-bold text-indigo-700 mb-2">{step.title}</h3>
+        <p className="text-sm text-gray-700">{step.desc}</p>
+      </motion.div>
+    ))}
+  </div>
+
+  <p className="text-center text-gray-600 mt-10 italic">
+    Every innovation starts small — and yours could be the next big idea!
+  </p>
+</section>
+
+
       {/* ================= PROBLEM STATEMENTS ================= */}
       <section id="challenges" className="max-w-6xl mx-auto px-6 py-16">
         <h2 className="text-3xl font-bold text-center text-indigo-700 mb-12">Problem Statements</h2>
